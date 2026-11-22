@@ -35,6 +35,8 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate
 # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
+# Install the test runner when working on the backend tests.
+pip install pytest
 cp .env.example .env
 # Add your own API key only if using AI-powered features.
 uvicorn app.main:app --reload --port 8000
